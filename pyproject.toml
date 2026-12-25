@@ -1,0 +1,27 @@
+[project]
+name = "mcp-server-seedream"
+version = "0.1.0"
+description = "MCP Server for Seedream 4.0 Image Generation API"
+requires-python = ">=3.10"
+dependencies = [
+    "fastmcp>=2.0.0",
+    "httpx>=0.27.0",
+    "pydantic>=2.0.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0.0",
+    "pytest-asyncio>=0.21.0",
+    "black>=23.0.0",
+    "isort>=5.12.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/your-username/mcp-server-seedream"
+Repository = "https://github.com/your-username/mcp-server-seedream"
+"Issues" = "https://github.com/your-username/mcp-server-seedream/issues"
